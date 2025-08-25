@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=3 uid="uid://blih43vjxlebp"]
+
+[ext_resource type="PackedScene" uid="uid://cm1mmo65ltqmb" path="res://scenes/ScoreDisplay.tscn" id="1_jfe5c"]
+
+[node name="PlayerBar" type="MarginContainer"]
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="LeftGroup" type="HBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="ScoreDisplay" parent="HBoxContainer" instance=ExtResource("1_jfe5c")]
+layout_mode = 2
+
+[node name="VomitBar" type="ProgressBar" parent="HBoxContainer"]
+layout_mode = 2

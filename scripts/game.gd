@@ -12,6 +12,10 @@ const COOKIE_SPAWN_BOUNDARY_Y_MAX: int = 540
 
 const START_NUM_COOKIES: int = 20
 
+@onready var player_bar = $PlayerBar
+var score = 0
+
+
 func _ready() -> void:
 	#var previous_position = Vector2(0, 0)
 	#var next_position = Vector2(0, 0)
@@ -31,4 +35,5 @@ func _ready() -> void:
 		#cookie_scene_instance.position = next_position
 		#
 		#previous_position = next_position
-	add_child(COOKIE.instantiate())
+	#add_child(COOKIE.instantiate())
+	print("help")
