@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://d2s5c2hbx00cm"]
+
+[ext_resource type="Texture2D" uid="uid://c43y32y3xbnu8" path="res://icon.svg" id="1_i5c4t"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_feb5d"]
+
+[node name="StaticBody2D" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_i5c4t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+scale = Vector2(7, 7)
+shape = SubResource("CircleShape2D_feb5d")
