@@ -2,8 +2,24 @@
 
 [ext_resource type="Script" uid="uid://dmch2qifwdvt2" path="res://scripts/game.gd" id="1_yqjtg"]
 [ext_resource type="PackedScene" uid="uid://bj6mosotr1jpy" path="res://scenes/cursor.tscn" id="2_yqjtg"]
+[ext_resource type="PackedScene" uid="uid://blih43vjxlebp" path="res://scenes/PlayerBar.tscn" id="3_cpr0p"]
 
 [node name="Game" type="Node2D"]
 script = ExtResource("1_yqjtg")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="MarginContainer" type="MarginContainer" parent="UI"]
+custom_minimum_size = Vector2(0, 80)
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -27.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="PlayerBar" parent="UI/MarginContainer" instance=ExtResource("3_cpr0p")]
+layout_mode = 2
 
 [node name="Node2D" parent="." instance=ExtResource("2_yqjtg")]
