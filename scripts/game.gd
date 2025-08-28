@@ -20,7 +20,7 @@ var score = 0
 func _ready() -> void:
 	var previous_position = Vector2(0, 0)
 	var next_position = Vector2(0, 0)
-	ScoreManager.connect("score_changed", self, "_on_score_changed")
+	ScoreManager.score_changed.connect(_on_score_changed)
 	for num in START_NUM_COOKIES:
 		var cookie_scene_instance = COOKIE.instantiate()
 		add_child(cookie_scene_instance)
